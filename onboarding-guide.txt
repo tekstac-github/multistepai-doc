@@ -1,0 +1,37 @@
+CloudLabs Support Documentation
+New Account Onboarding Guide
+
+This guide walks a new customer through getting a CloudLabs account fully
+set up and ready for their team.
+
+Step 1: Create Your Account
+   Sign up at cloudlabs.example.com using a company email address. You will
+   receive a verification email within a few minutes.
+
+Step 2: Verify Your Email
+   Click the verification link in the email. Accounts that are not verified
+   within 7 days are automatically suspended and must be recreated.
+
+Step 3: Set Up Billing
+   Go to Settings > Billing and add a payment method. You can choose a
+   monthly or annual plan. A valid payment method is required before you
+   can invite teammates or create projects.
+
+Step 4: Invite Your Team
+   From Settings > Team, invite teammates by email. Each invited teammate
+   receives a link to join your organization. You can assign roles
+   (Admin, Editor, or Viewer) at invite time or later.
+
+Step 5: Create Your First Project
+   Click "New Project" from the dashboard, choose a template or start
+   blank, and name your project. Your first project is free to create on
+   any plan.
+
+Step 6: Explore the Onboarding Checklist
+   Every new account has a built-in onboarding checklist on the dashboard
+   that tracks these steps and unlocks a starter credit bonus once all
+   steps are complete.
+
+Support
+   If you get stuck at any step, contact
+   onboarding-support@cloudlabs.example.com.

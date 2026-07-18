@@ -1,0 +1,32 @@
+CloudLabs Support Documentation
+Frequently Asked Questions
+
+Q: What plans does CloudLabs offer?
+A: CloudLabs offers three plans: Basic (individuals and small teams),
+   Pro (growing teams, includes priority support), and Enterprise (custom
+   pricing, dedicated support, and SSO).
+
+Q: Can I change plans at any time?
+A: Yes. You can upgrade at any time and the change takes effect
+   immediately. Downgrades take effect at the start of your next billing
+   cycle.
+
+Q: What are your support hours?
+A: Standard support is available Monday-Friday, 9 AM-6 PM Eastern Time.
+   Pro and Enterprise customers also get access to 24/5 chat support.
+
+Q: Do you offer a free trial?
+A: Yes, all new accounts start with a 14-day free trial of the Pro plan.
+   No credit card is required to start the trial.
+
+Q: How do I export my data?
+A: Go to Settings > Data Export to download a full export of your
+   projects, files, and account activity in JSON or CSV format.
+
+Q: Is my data encrypted?
+A: Yes. All customer data is encrypted at rest and in transit using
+   industry-standard AES-256 and TLS 1.2+.
+
+Q: How do I close my account?
+A: Go to Settings > Account > Close Account. Closing your account is
+   immediate and cannot be undone; export any data you need first.

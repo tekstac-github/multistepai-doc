@@ -1,0 +1,35 @@
+CloudLabs Support Documentation
+Refund Policy
+
+Effective Date: January 1, 2026
+
+1. Standard Refund Window
+   Customers may request a full refund within 30 days of purchase for any
+   subscription plan (Basic, Pro, or Enterprise), provided the account has
+   not exceeded 20% of its included usage quota for that billing cycle.
+
+2. How to Request a Refund
+   - Sign in to your account and go to Billing > Payment History.
+   - Select the charge you want refunded and click "Request Refund."
+   - Refund requests are reviewed within 3 business days.
+   - Approved refunds are issued to the original payment method within
+     5-10 business days.
+
+3. Non-Refundable Items
+   - Custom onboarding or training sessions that have already taken place.
+   - Add-on credits that have already been consumed.
+   - Any charge older than 60 days from the request date.
+
+4. Annual Plan Exceptions
+   Annual plans are refundable on a prorated basis only within the first
+   14 days of the annual term. After 14 days, annual plans are non-refundable
+   but may be downgraded or cancelled to prevent renewal.
+
+5. Enterprise Agreements
+   Customers on a custom Enterprise agreement should refer to the refund
+   terms in their signed order form, which supersede this general policy.
+
+6. Contact
+   For refund questions not covered above, contact
+   billing-support@cloudlabs.example.com or open a support ticket from the
+   Help menu.
